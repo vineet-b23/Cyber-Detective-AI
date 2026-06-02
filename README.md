@@ -24,4 +24,4 @@ As a child, I loved solving mysteries and asking questions. Today, I combined th
 
 ## Live Demo
 
-[GitHub Pages Link]
+[[GitHub Pages Link]](https://vineet-b23.github.io/Cyber-Detective-AI/)
