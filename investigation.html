@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investigation Center</title>
+<link rel="stylesheet" href="investigation.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="left-panel">
+<h1>CASE FILE</h1>
+<div id="caseCard">
+<h2 id="caseTitle"></h2>
+<p id="caseDescription"></p>
+<ul id="clueList"></ul>
+</div>
+</div>
+
+<div class="right-panel">
+<div id="scoreBoard">
+Score: <span id="score">0</span>
+</div>
+
+<h1>DETECTIVE ANALYSIS</h1>
+<textarea id="answerInput" placeholder="Enter your findings..."></textarea>
+
+<button id="submitBtn">
+ANALYZE EVIDENCE
+</button>
+
+<button id="hintBtn">
+REQUEST HINT
+</button>
+
+<button id="showAnswerBtn">
+SHOW ANSWER
+</button>
+
+<div id="resultBox"></div>
+
+<button id="nextBtn">
+NEXT CASE
+</button>
+</div>
+
+</div>
+
+<script src="cases.js"></script>
+<script src="investigation.js"></script>
+
+</body>
+</html>

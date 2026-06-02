@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    overflow:hidden;
+    font-family:'Orbitron',sans-serif;
+    color:white;
+}
+
+#matrix{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-2;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at center,
+    rgba(0,255,150,0.08),
+    rgba(0,0,0,0.95));
+    z-index:-1;
+}
+
+.container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.badge{
+    border:1px solid #00ff88;
+    padding:10px 18px;
+    margin-bottom:25px;
+    color:#00ff88;
+    font-size:.8rem;
+    letter-spacing:3px;
+    box-shadow:0 0 15px #00ff88;
+}
+
+.title{
+    font-size:5rem;
+    font-weight:800;
+    letter-spacing:5px;
+
+    text-shadow:
+    0 0 10px #00ff88,
+    0 0 30px #00ff88,
+    0 0 60px #00ff88;
+
+    animation:pulse 3s infinite;
+}
+
+.subtitle{
+    margin-top:25px;
+    line-height:2;
+    color:#bdbdbd;
+    font-size:1.1rem;
+}
+
+.stats{
+    display:flex;
+    gap:25px;
+    margin-top:45px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:160px;
+    padding:20px;
+
+    border:1px solid rgba(0,255,136,.3);
+
+    backdrop-filter:blur(10px);
+
+    background:rgba(255,255,255,.03);
+
+    border-radius:12px;
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 20px rgba(0,255,136,.5);
+}
+
+.number{
+    display:block;
+    font-size:2rem;
+    color:#00ff88;
+}
+
+.label{
+    display:block;
+    margin-top:8px;
+    color:#bdbdbd;
+}
+
+#startBtn{
+    margin-top:50px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    background:#00ff88;
+
+    color:black;
+
+    font-weight:bold;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+#startBtn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+    0 0 20px #00ff88,
+    0 0 50px #00ff88,
+    0 0 90px #00ff88;
+}
+
+.footer-text{
+    margin-top:25px;
+    color:#777;
+    letter-spacing:3px;
+}
+
+@keyframes pulse{
+
+    0%{
+        opacity:.8;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:.8;
+    }
+}
+
+@media(max-width:768px){
+
+    .title{
+        font-size:2.8rem;
+    }
+
+    .stats{
+        justify-content:center;
+    }
+}
+
+.high-score{
+margin-top:30px;
+font-size:1.2rem;
+color:#00ff88;
+text-align:center;
+}

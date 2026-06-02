@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:
+    radial-gradient(circle at center,
+    #0b0b0b,
+    #000);
+
+    color:white;
+
+    font-family:'Orbitron',sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+.results-screen{
+
+    width:100%;
+
+    max-width:900px;
+
+    text-align:center;
+}
+
+.classified{
+
+    color:#ff5252;
+
+    letter-spacing:4px;
+
+    margin-bottom:20px;
+
+    font-size:0.9rem;
+}
+
+.results-screen h1{
+
+    color:#00ff88;
+
+    margin-bottom:30px;
+
+    font-size:3rem;
+
+    text-shadow:
+    0 0 10px #00ff88,
+    0 0 30px #00ff88;
+}
+
+.stat-card{
+
+    background:
+    rgba(255,255,255,.03);
+
+    border:
+    1px solid rgba(0,255,136,.3);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 0 20px rgba(0,255,136,.2);
+
+    text-align:left;
+}
+
+.stat-card h2{
+
+    color:#00ff88;
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+.stat-card p{
+
+    margin:12px 0;
+
+    padding:12px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.08);
+}
+
+.stat-card span{
+
+    color:#00ff88;
+
+    font-weight:bold;
+}
+
+#homeBtn{
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    background:#00ff88;
+
+    color:black;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#homeBtn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 0 20px #00ff88,
+    0 0 40px #00ff88;
+}
+
+.no-data{
+
+    background:
+    rgba(255,0,0,.08);
+
+    border:
+    1px solid rgba(255,0,0,.3);
+
+    border-radius:15px;
+
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+    .results-screen h1{
+
+        font-size:2rem;
+    }
+
+    .stat-card p{
+
+        flex-direction:column;
+
+        gap:8px;
+
+        text-align:center;
+    }
+}
